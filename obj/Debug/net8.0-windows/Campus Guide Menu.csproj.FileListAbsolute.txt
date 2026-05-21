@@ -1,0 +1,55 @@
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Campus Guide Menu.exe
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Campus Guide Menu.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\GMap.NET.Core.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\GMap.NET.WindowsForms.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\MetroFramework.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.csproj.AssemblyReference.cache
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.BuildingsForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.FacilitiesForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.HomeForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.LoginForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.ParkingForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.Properties.Resources.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.RoutesForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.csproj.GenerateResource.cache
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.AssemblyInfoInputs.cache
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.AssemblyInfo.cs
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.csproj.CoreCompileInputs.cache
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus G.E326C37B.Up2Date
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\refint\Campus Guide Menu.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.pdb
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Campus Guide Menu.deps.json
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Campus Guide Menu.runtimeconfig.json
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\Campus Guide Menu.pdb
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus Guide Menu.genruntimeconfig.cache
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\ref\Campus Guide Menu.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\System.Threading.AccessControl.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Threading.AccessControl.dll
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.AnalyticsForm.resources
+C:\Users\bulaw\source\repos\Campus Guide Menu\obj\Debug\net8.0-windows\Campus_Guide_Menu.SignUpForm.resources
